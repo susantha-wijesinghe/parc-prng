@@ -1,0 +1,16 @@
+# table1_kat.txt - PARC known-answer test vectors (reproduces Table 1 of the paper)
+#
+# First data line (parameters, 64-bit hex): k0 k1 C0 F_{-1}
+# Remaining lines: i f_i r_i O_i
+#   i    block index from C0 (C_i = C0 + i)
+#   f_i  E_K(C_i), PRINCE encryption under K = k0||k1
+#   r_i  D_K(C_i), PRINCE decryption via the alpha-reflection
+#   O_i  PARC output block, O_i = f_i XOR F_{i-1}, F_i = r_i XOR O_i
+#
+# These are the first five blocks of fixtures/cross_check_case_a.txt.
+0123456789abcdef fedcba9876543210 0000000000000005 00000000deadbeef
+0 93d81b525288b70c 03280d2ba04ebdef 93d81b528c2509e3
+1 5f2edf6d639a7a3e b3ae4eb5e5fd03fb cfdec9144ff1ce32
+2 d53ce85e4eb121a1 0bd2b7bca7bff708 a94c6fffe4bdec68
+3 005f32402dcb189e 2378d9aa7ad30271 a2c1ea036ec903fe
+4 5a3ab0b9204928ee 2127852ecc4858f3 db83831034532961

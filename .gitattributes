@@ -1,0 +1,5 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Raw tool output and binary checkpoints are stored byte-for-byte
+results/** -text

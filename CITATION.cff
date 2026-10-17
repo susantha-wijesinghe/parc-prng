@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "PARC: reference implementations, RTL and result files"
+type: software
+license: MIT
+repository-code: "https://github.com/susantha-wijesinghe/parc-prng"
+authors:
+  - family-names: Wijesinghe
+    given-names: W.A. Susantha
+    email: susantha@wyb.ac.lk
+    affiliation: "Department of Electronics, Wayamba University of Sri Lanka"
+    orcid: "https://orcid.org/0000-0002-8485-5369"
+preferred-citation:
+  type: article
+  title: "PARC: A Cipher-Aware Reflective Architecture for Lightweight Pseudo-Random Number Generation on FPGA"
+  authors:
+    - family-names: Wijesinghe
+      given-names: W.A. Susantha
+      orcid: "https://orcid.org/0000-0002-8485-5369"
+  journal: "Journal of Cryptographic Engineering"
+  status: submitted
+  year: 2026

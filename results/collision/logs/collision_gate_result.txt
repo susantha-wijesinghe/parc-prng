@@ -1,0 +1,1 @@
+OK: observed=6 expected=8.000000 direction=low p_tail=0.313374 verdict=OK

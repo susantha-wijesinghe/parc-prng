@@ -1,0 +1,188 @@
+{
+  "parc": {
+    "Frequency": {
+      "passed": 985,
+      "total": 1000
+    },
+    "BlockFrequency": {
+      "passed": 994,
+      "total": 1000
+    },
+    "CumulativeSums": {
+      "passed": 1976,
+      "total": 2000
+    },
+    "Runs": {
+      "passed": 986,
+      "total": 1000
+    },
+    "LongestRun": {
+      "passed": 989,
+      "total": 1000
+    },
+    "Rank": {
+      "passed": 989,
+      "total": 1000
+    },
+    "FFT": {
+      "passed": 988,
+      "total": 1000
+    },
+    "NonOverlappingTemplate": {
+      "passed": 146480,
+      "total": 148000
+    },
+    "OverlappingTemplate": {
+      "passed": 988,
+      "total": 1000
+    },
+    "Universal": {
+      "passed": 987,
+      "total": 1000
+    },
+    "ApproximateEntropy": {
+      "passed": 986,
+      "total": 1000
+    },
+    "RandomExcursions": {
+      "passed": 4741,
+      "total": 4792
+    },
+    "RandomExcursionsVariant": {
+      "passed": 10679,
+      "total": 10782
+    },
+    "Serial": {
+      "passed": 1990,
+      "total": 2000
+    },
+    "LinearComplexity": {
+      "passed": 991,
+      "total": 1000
+    }
+  },
+  "ctr": {
+    "Frequency": {
+      "passed": 990,
+      "total": 1000
+    },
+    "BlockFrequency": {
+      "passed": 996,
+      "total": 1000
+    },
+    "CumulativeSums": {
+      "passed": 1983,
+      "total": 2000
+    },
+    "Runs": {
+      "passed": 991,
+      "total": 1000
+    },
+    "LongestRun": {
+      "passed": 985,
+      "total": 1000
+    },
+    "Rank": {
+      "passed": 988,
+      "total": 1000
+    },
+    "FFT": {
+      "passed": 991,
+      "total": 1000
+    },
+    "NonOverlappingTemplate": {
+      "passed": 146555,
+      "total": 148000
+    },
+    "OverlappingTemplate": {
+      "passed": 995,
+      "total": 1000
+    },
+    "Universal": {
+      "passed": 990,
+      "total": 1000
+    },
+    "ApproximateEntropy": {
+      "passed": 990,
+      "total": 1000
+    },
+    "RandomExcursions": {
+      "passed": 4964,
+      "total": 5024
+    },
+    "RandomExcursionsVariant": {
+      "passed": 11182,
+      "total": 11304
+    },
+    "Serial": {
+      "passed": 1972,
+      "total": 2000
+    },
+    "LinearComplexity": {
+      "passed": 986,
+      "total": 1000
+    }
+  },
+  "ofb": {
+    "Frequency": {
+      "passed": 987,
+      "total": 1000
+    },
+    "BlockFrequency": {
+      "passed": 990,
+      "total": 1000
+    },
+    "CumulativeSums": {
+      "passed": 1975,
+      "total": 2000
+    },
+    "Runs": {
+      "passed": 991,
+      "total": 1000
+    },
+    "LongestRun": {
+      "passed": 989,
+      "total": 1000
+    },
+    "Rank": {
+      "passed": 985,
+      "total": 1000
+    },
+    "FFT": {
+      "passed": 991,
+      "total": 1000
+    },
+    "NonOverlappingTemplate": {
+      "passed": 146520,
+      "total": 148000
+    },
+    "OverlappingTemplate": {
+      "passed": 992,
+      "total": 1000
+    },
+    "Universal": {
+      "passed": 989,
+      "total": 1000
+    },
+    "ApproximateEntropy": {
+      "passed": 988,
+      "total": 1000
+    },
+    "RandomExcursions": {
+      "passed": 4788,
+      "total": 4840
+    },
+    "RandomExcursionsVariant": {
+      "passed": 10827,
+      "total": 10890
+    },
+    "Serial": {
+      "passed": 1979,
+      "total": 2000
+    },
+    "LinearComplexity": {
+      "passed": 992,
+      "total": 1000
+    }
+  }
+}

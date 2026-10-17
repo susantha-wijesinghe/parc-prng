@@ -1,0 +1,4 @@
+run_label,mode,n_total,values_counted,observed_collisions,expected_collisions,timestamp_unix
+parc_key0,parc,17179869184,17179869184,6,8.000000,1791077272
+ctr_key0,ctr,17179869184,17179869184,0,8.000000,1791094685
+parc_key1,parc,17179869184,17179869184,4,8.000000,1791162854

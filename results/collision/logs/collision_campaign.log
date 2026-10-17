@@ -1,0 +1,12 @@
+[2026-10-03T08:33:47Z] campaign: starting parc_key0
+[2026-10-03T08:52:40Z] campaign: parc_key0 already running independently -- waiting for it rather than starting a second copy
+[2026-10-03T09:20:52Z] campaign: parc_key0 already running independently -- waiting for it rather than starting a second copy
+[2026-10-04T01:28:08Z] campaign: parc_key0 finished (was already running)
+[2026-10-04T01:28:09Z] campaign: GATE on parc_key0 -- observed=6 expected=8.000000 direction=low p_tail=0.313374 verdict=OK
+[2026-10-04T01:28:09Z] campaign: starting/resuming ctr_key0
+[2026-10-04T02:20:28Z] campaign: parc_key0 already finalized, skipping
+[2026-10-04T02:20:28Z] campaign: ctr_key0 already running independently -- waiting for it rather than starting a second copy
+[2026-10-04T06:18:14Z] campaign: ctr_key0 finished (was already running)
+[2026-10-04T06:18:14Z] campaign: starting/resuming parc_key1 (idx)
+[2026-10-05T01:14:14Z] campaign: parc_key1 finalize step done -- NOT committed, buckets NOT deleted (manual steps)
+[2026-10-05T01:14:14Z] campaign: QUEUE COMPLETE (parc_key0, ctr_key0, parc_key1-idx)

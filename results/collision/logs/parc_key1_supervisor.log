@@ -1,0 +1,2 @@
+[2026-10-04T06:18:14Z] collision_run.sh: attempt 1 for parc_key1 (runidx)
+[2026-10-05T01:14:14Z] collision_run.sh: parc_key1 FINALIZEIDX done -- <repo>/results/collision/parc_key1_pairs.csv written, NOT committed, buckets NOT deleted. Commit + confirm pairs, then run 'collision_gen cleanup <run_dir>' manually.

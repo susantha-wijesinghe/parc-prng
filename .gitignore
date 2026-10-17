@@ -1,0 +1,28 @@
+# C build outputs
+*.o
+/c/test_prince
+/c/test_cross_check
+/c/parc_test
+/c/nist_stream_gen
+/c/testu01_harness
+/scripts/collision_gen
+/scripts/confirm_pairs
+
+# Icarus Verilog build and simulation outputs
+/HDL/tb_*
+!/HDL/tb_*.v
+*.vvp
+*.vcd
+/HDL/parc_rng_10Mbit.bin
+
+# Vivado build outputs
+/vivado_runs/
+/vivado/vivado*.jou
+/vivado/vivado*.log
+/vivado/.Xil/
+
+# Python
+__pycache__/
+
+# macOS
+.DS_Store

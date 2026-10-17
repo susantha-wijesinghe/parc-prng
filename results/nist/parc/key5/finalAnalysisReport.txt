@@ -1,0 +1,208 @@
+------------------------------------------------------------------------------
+RESULTS FOR THE UNIFORMITY OF P-VALUES AND THE PROPORTION OF PASSING SEQUENCES
+------------------------------------------------------------------------------
+   generator is <<stream_dir>/parc_key5.bin>
+------------------------------------------------------------------------------
+ C1  C2  C3  C4  C5  C6  C7  C8  C9 C10  P-VALUE  PROPORTION  STATISTICAL TEST
+------------------------------------------------------------------------------
+ 13   5   7  11  11  13   9  10   9  12  0.739918     99/100     Frequency
+ 11  10  10   9   8  11   8  16   7  10  0.779188     99/100     BlockFrequency
+ 11   8   8  10  10  13  11   5  14  10  0.739918     99/100     CumulativeSums
+ 11  13   5   8  11  10   9  16   7  10  0.474986     98/100     CumulativeSums
+ 10   9  12  19  10   6   8  13   6   7  0.122325     99/100     Runs
+ 12   7   9  10  10   8   8  18  10   8  0.437274     97/100     LongestRun
+  6   9  16  12   7  14   6  12   9   9  0.319084    100/100     Rank
+ 11  13  13  10   9  11   9  10   6   8  0.897763     99/100     FFT
+ 14  10   7   9  13   8  11   7   9  12  0.798139     98/100     NonOverlappingTemplate
+ 14  10   7   5  11   9   9  11   4  20  0.025193     99/100     NonOverlappingTemplate
+  4   6  10   9  16  13  12  11   9  10  0.319084    100/100     NonOverlappingTemplate
+ 12  11  10  12   7  12   5   8   8  15  0.534146     99/100     NonOverlappingTemplate
+ 13  10   7  11  10   9   9   9   9  13  0.955835     99/100     NonOverlappingTemplate
+ 10   7  12   8  12  16   7  11   6  11  0.494392    100/100     NonOverlappingTemplate
+ 15   9  10  11  14   5   7  11  13   5  0.262249     99/100     NonOverlappingTemplate
+  9  13   4  13  11   6  10   9  10  15  0.366918     98/100     NonOverlappingTemplate
+ 10   8   4  14  14  17   7   5  10  11  0.075719     98/100     NonOverlappingTemplate
+  6  10  12  14  14   9  10  14   5   6  0.275709     99/100     NonOverlappingTemplate
+  8  11   8   7  12  12  17  11   7   7  0.401199     98/100     NonOverlappingTemplate
+ 15   5  13  10   8  10  12   7   6  14  0.289667     99/100     NonOverlappingTemplate
+  6  11  15  10  12   6   6  19   6   9  0.040108     98/100     NonOverlappingTemplate
+ 13   8   8  12   9  10  12   9   7  12  0.911413     99/100     NonOverlappingTemplate
+  6  11   9  13  13  10  11  11   7   9  0.851383     98/100     NonOverlappingTemplate
+ 10  14   8  10   5  10   7  11  16   9  0.419021     99/100     NonOverlappingTemplate
+ 16   7   5  14   8  10   8  14  10   8  0.249284     97/100     NonOverlappingTemplate
+ 11  13  10   6  15  13   7   7   5  13  0.262249     97/100     NonOverlappingTemplate
+  8  12  10  12  10  11  17   4   6  10  0.249284     99/100     NonOverlappingTemplate
+ 12  10   8  13   8   7  17   7  12   6  0.289667    100/100     NonOverlappingTemplate
+  8   7   9  17  10   5   9  12  15   8  0.202268     99/100     NonOverlappingTemplate
+ 12   4  13  15   7   7  15   8   8  11  0.181557     99/100     NonOverlappingTemplate
+ 14  16   8   9   9  10  10   8   8   8  0.637119     99/100     NonOverlappingTemplate
+  7   8   6   7  12  14  11   8  11  16  0.350485     99/100     NonOverlappingTemplate
+ 13  13   6   7   7  10   9  10  10  15  0.554420    100/100     NonOverlappingTemplate
+  9  10   7  13  14  13   7   4  10  13  0.366918     99/100     NonOverlappingTemplate
+ 12  10   9   6  15  11   8  12   9   8  0.739918     99/100     NonOverlappingTemplate
+  7   7   7  14  17   9   8   9  13   9  0.289667     99/100     NonOverlappingTemplate
+ 10  12  12  10  12   9   7  10  13   5  0.779188     98/100     NonOverlappingTemplate
+  8  14   9   7   9  11  11   8  11  12  0.897763     99/100     NonOverlappingTemplate
+ 14  10  11  10  11  12  10   4   8  10  0.719747    100/100     NonOverlappingTemplate
+  7  11  13  10   4  14   8   9  18   6  0.075719    100/100     NonOverlappingTemplate
+ 13   6   7   9  11  14   8  12   8  12  0.657933     98/100     NonOverlappingTemplate
+ 14   8  11  10   8  16   7  13   5   8  0.289667     99/100     NonOverlappingTemplate
+  8  11   6  14  14   7  10  12  11   7  0.574903    100/100     NonOverlappingTemplate
+  9   8  10  13   9  10  12  10  11   8  0.983453     99/100     NonOverlappingTemplate
+ 16   7   9  11  11  10   8   6  10  12  0.616305     99/100     NonOverlappingTemplate
+ 10   4   8  10  11   9   9  16  15   8  0.289667     99/100     NonOverlappingTemplate
+ 11  10  15  12  15   5   9   7   8   8  0.366918     98/100     NonOverlappingTemplate
+  6  10  11  12  12  11  13  10   6   9  0.816537    100/100     NonOverlappingTemplate
+  5   9   9  10   6  11  10  15  12  13  0.514124     99/100     NonOverlappingTemplate
+ 14  10  16  14   6   5   7  11   6  11  0.137282     98/100     NonOverlappingTemplate
+ 10   9  11  15   6   9  15   9  11   5  0.383827     99/100     NonOverlappingTemplate
+  8  10   9  10  14   9  11   8   9  12  0.955835     99/100     NonOverlappingTemplate
+ 14  13  12   9   7   9   8   8  14   6  0.534146    100/100     NonOverlappingTemplate
+ 11  10   8   5  13  13  12  11   5  12  0.514124     98/100     NonOverlappingTemplate
+ 15   9   9   9   7   9  13  11   9   9  0.834308     98/100     NonOverlappingTemplate
+ 11   6   9  12  13   4  21   9   6   9  0.014550    100/100     NonOverlappingTemplate
+  9   8   5   7  18  10   7  10  13  13  0.162606     98/100     NonOverlappingTemplate
+ 12   8  14  11   6  10  10   9   8  12  0.834308     99/100     NonOverlappingTemplate
+ 12   8  10   9   7  12  10   7  11  14  0.851383     96/100     NonOverlappingTemplate
+  9   9   9  12   9  13  12   9  11   7  0.955835     98/100     NonOverlappingTemplate
+ 11   8  10   7  11   8  19   8  13   5  0.129620    100/100     NonOverlappingTemplate
+ 12   9  16  13   8  13   7   5  10   7  0.304126     98/100     NonOverlappingTemplate
+ 11   7   5  11  11  16  13  10   6  10  0.366918    100/100     NonOverlappingTemplate
+  7  16  10  13   9  10   8  11  11   5  0.474986    100/100     NonOverlappingTemplate
+  8  14   9   8   9  10  12   9  10  11  0.955835     98/100     NonOverlappingTemplate
+  6  14   7  12  10   8  11   7  14  11  0.574903     99/100     NonOverlappingTemplate
+  9  12  11   9   6   7  10  12  12  12  0.883171     98/100     NonOverlappingTemplate
+  8   5  13  17  10  12   4  10  10  11  0.171867     99/100     NonOverlappingTemplate
+ 14   9  11   4   9   9  11   7  10  16  0.334538     98/100     NonOverlappingTemplate
+ 12  13  10  11   8  11   8  12   8   7  0.911413     96/100     NonOverlappingTemplate
+  5   4  13  10   8   8  15  12  12  13  0.213309    100/100     NonOverlappingTemplate
+ 17   9  11  11  14   6   2  11  11   8  0.080519    100/100     NonOverlappingTemplate
+  9  11   8   9  12   7  11  13  12   8  0.924076     98/100     NonOverlappingTemplate
+ 10  10  13   9  13  11   9   9   7   9  0.955835     99/100     NonOverlappingTemplate
+ 12  10  11   9  13  18   7  10   4   6  0.122325    100/100     NonOverlappingTemplate
+ 10  13   5   9  10  13  13   8  11   8  0.719747    100/100     NonOverlappingTemplate
+  4   7  11  14  12   9   9  13  10  11  0.554420     99/100     NonOverlappingTemplate
+  9   9   9  11   9  10  12   9  12  10  0.997823    100/100     NonOverlappingTemplate
+ 12   4  16   7  12   9   9  13  10   8  0.319084     99/100     NonOverlappingTemplate
+ 14  14   9  13   9  13  10   7   4   7  0.304126     98/100     NonOverlappingTemplate
+  9   9   9   9   9  16   9   8  15   7  0.534146     98/100     NonOverlappingTemplate
+ 12   6   8   9   6  12  14  14   9  10  0.554420    100/100     NonOverlappingTemplate
+ 14  10   7   9  13   8  11   7   9  12  0.798139     98/100     NonOverlappingTemplate
+ 11  16   7   8  12  14   7   8  10   7  0.419021     98/100     NonOverlappingTemplate
+  5   8  14  12  11   9  13   7   9  12  0.595549    100/100     NonOverlappingTemplate
+  9   7  11  10  10  12  10  10  11  10  0.996335    100/100     NonOverlappingTemplate
+ 11   5  11  13  11  13   8   8   9  11  0.779188     97/100     NonOverlappingTemplate
+  6  10   8   7  16   9  11   8  11  14  0.455937     98/100     NonOverlappingTemplate
+ 12   6  12   9  10  10  15  13   6   7  0.494392     99/100     NonOverlappingTemplate
+  6  11  10  11   3  12  16   8  10  13  0.213309     99/100     NonOverlappingTemplate
+  9  12   9  15   7  13   8   7   6  14  0.401199     99/100     NonOverlappingTemplate
+ 14   7  11  13   9   6  16  12   7   5  0.181557     99/100     NonOverlappingTemplate
+ 10  11   7  14  10   9   9  10  11   9  0.964295     98/100     NonOverlappingTemplate
+ 11  13   9   9  15   9   3  12   8  11  0.383827    100/100     NonOverlappingTemplate
+  9  11  12   9   9  13  11   7   6  13  0.816537     98/100     NonOverlappingTemplate
+  9  10  11   8   6   6  17  12   9  12  0.383827    100/100     NonOverlappingTemplate
+ 13  12   8  10  10  10  11   9   7  10  0.971699     99/100     NonOverlappingTemplate
+ 10   7   6   9  12   8  14  13  10  11  0.739918    100/100     NonOverlappingTemplate
+ 11  16  10  12   8  10  14   6   8   5  0.304126     98/100     NonOverlappingTemplate
+ 11  13  12  11   8   8   8   7  10  12  0.911413    100/100     NonOverlappingTemplate
+  6  11   8  13  14  10   8  16   6   8  0.304126     98/100     NonOverlappingTemplate
+ 13   7  13  13   6  13   7  10  10   8  0.595549    100/100     NonOverlappingTemplate
+ 13  15  10  10   9   6   5  11  10  11  0.554420     98/100     NonOverlappingTemplate
+ 10   8  17  13   4   7   7  14   8  12  0.122325     98/100     NonOverlappingTemplate
+  8  10  13   9   8   9  10  11  13   9  0.964295     99/100     NonOverlappingTemplate
+ 13   7  11   5  14  12  13   5  10  10  0.366918    100/100     NonOverlappingTemplate
+  9  10  10  11  11   8  12  12  12   5  0.883171     98/100     NonOverlappingTemplate
+ 12   7   7  13  13   9  14  13   7   5  0.350485     97/100     NonOverlappingTemplate
+  5   9   9  10   5  13  12   9  12  16  0.304126    100/100     NonOverlappingTemplate
+  6   1  16   7   8   6  16  17  12  11  0.002758    100/100     NonOverlappingTemplate
+ 10   9   9  12  14   8  10   9  11   8  0.955835     99/100     NonOverlappingTemplate
+  5   7  12  15  10  13   8   4  19   7  0.016717     99/100     NonOverlappingTemplate
+ 12   9  11  16  11  10   9   8   8   6  0.657933    100/100     NonOverlappingTemplate
+  9  10  12  16   9   7  12   7   8  10  0.657933     99/100     NonOverlappingTemplate
+  8   9   4  11  11  12  10  11  11  13  0.759756     99/100     NonOverlappingTemplate
+  8  16  14   5  10   8   9   7   9  14  0.262249     98/100     NonOverlappingTemplate
+ 15  11   5  10  16   8  10  11   8   6  0.262249     99/100     NonOverlappingTemplate
+  9  14  16  10   8  11   7   7  11   7  0.474986     99/100     NonOverlappingTemplate
+  9  14  13   7   9   8  10  13   9   8  0.798139    100/100     NonOverlappingTemplate
+  6  14  11   9  10  16   9   7   6  12  0.350485     99/100     NonOverlappingTemplate
+ 12   3  13  17   8   6  11  11   6  13  0.071177     99/100     NonOverlappingTemplate
+ 14  11   9   9  10  13   3  15   5  11  0.171867     99/100     NonOverlappingTemplate
+  7  10  12  10  12  13  11   5  12   8  0.739918     99/100     NonOverlappingTemplate
+  7  12  12  11   9   8   9   5  11  16  0.474986    100/100     NonOverlappingTemplate
+ 13  11   6  13   8  10  12  11   9   7  0.798139     99/100     NonOverlappingTemplate
+ 15   8  10   6   9  10  12  11   6  13  0.574903     99/100     NonOverlappingTemplate
+  5  13   7  10   8  12  10   6  15  14  0.289667    100/100     NonOverlappingTemplate
+ 13  12   7  11  12   8  11  11  10   5  0.759756     99/100     NonOverlappingTemplate
+  9   5  12  10   6  13   9   8  12  16  0.350485    100/100     NonOverlappingTemplate
+  7   8   9  13  10  12   7   9  13  12  0.834308     97/100     NonOverlappingTemplate
+  6  10   6   6  10  11  11  15   6  19  0.045675     99/100     NonOverlappingTemplate
+ 14  14   9   6   8  11   6   8  10  14  0.437274     99/100     NonOverlappingTemplate
+  6  11   5  14  10  18   9   8   6  13  0.085587    100/100     NonOverlappingTemplate
+ 14  11  11  11  10   6   8  10   8  11  0.883171    100/100     NonOverlappingTemplate
+ 13  11   9  11  10  15   5   8   5  13  0.350485     97/100     NonOverlappingTemplate
+  9  10  14   6   9   8   9  10  10  15  0.699313     99/100     NonOverlappingTemplate
+  7   8  12   7   9   5  11  14  12  15  0.366918    100/100     NonOverlappingTemplate
+ 17  13  13   9   9  13   9   6   5   6  0.137282     98/100     NonOverlappingTemplate
+  9  11   8   9   3  12  18   6  11  13  0.090936     98/100     NonOverlappingTemplate
+  8  11  10   6  12  14   8  11   9  11  0.851383     99/100     NonOverlappingTemplate
+ 18  14  10  13   5  12   6   5   7  10  0.051942     98/100     NonOverlappingTemplate
+  9  15  12  11  14   4   9  11   6   9  0.334538     99/100     NonOverlappingTemplate
+  7   6   9   8   6  11  21  14   7  11  0.021999    100/100     NonOverlappingTemplate
+ 10   4   5  12  13  13  17   8   9   9  0.129620    100/100     NonOverlappingTemplate
+  7   8  11  12   8  16   9   5  14  10  0.350485     98/100     NonOverlappingTemplate
+ 11  11  10  12   7  13   7   7  14   8  0.719747     99/100     NonOverlappingTemplate
+ 11   9  14  10  10  12  12  12   5   5  0.534146     98/100     NonOverlappingTemplate
+ 14  11  10  10   8   5  15  12  10   5  0.350485    100/100     NonOverlappingTemplate
+  9   5  17  13   6   7   8  11  14  10  0.162606     99/100     NonOverlappingTemplate
+ 14  11  11   5   6  15  11  10   9   8  0.437274    100/100     NonOverlappingTemplate
+ 10  16  10   6   7  12  11   8   8  12  0.554420     99/100     NonOverlappingTemplate
+  8   8  10  14  11   9   7  12  13   8  0.816537    100/100     NonOverlappingTemplate
+ 11  13  14   6  10  17   6   3  13   7  0.042808     97/100     NonOverlappingTemplate
+ 12  13   5   8   9  13   3  18  12   7  0.037566    100/100     NonOverlappingTemplate
+ 16  11   7  11  14   7   9   4  14   7  0.145326     98/100     NonOverlappingTemplate
+ 12   6   8   9   6  12  14  14   9  10  0.554420    100/100     NonOverlappingTemplate
+ 10   7  10  13  12  10  10   9  12   7  0.935716     99/100     OverlappingTemplate
+ 10   8  10  17   9   6  13  10   7  10  0.455937     99/100     Universal
+ 15  11   9   8  10  10   4  10   9  14  0.494392     99/100     ApproximateEntropy
+ 13   6   7   7   6   6   2   3   5   6  0.170294     60/61      RandomExcursions
+  8   3   6   4   8   8   3   7   8   6  0.689019     59/61      RandomExcursions
+  4   7   6   5   7   5   8   5   8   6  0.970538     60/61      RandomExcursions
+ 10   5   5   4   8   6   7   4   7   5  0.788728     61/61      RandomExcursions
+  7   3   4   5   4   7  11   4   7   9  0.364146     59/61      RandomExcursions
+  8   7   6   2   8   5   4   8   5   8  0.689019     61/61      RandomExcursions
+  4  14   4   4   6   9   8   3   4   5  0.046169     60/61      RandomExcursions
+  8   6   8   3   4   5   7   9   7   4  0.723129     59/61      RandomExcursions
+ 10   4   3   7   7   4   9   8   3   6  0.392456     60/61      RandomExcursionsVariant
+  8   8   1   5   9   4   5   8   5   8  0.392456     60/61      RandomExcursionsVariant
+  6  10   2   5   6   7   5   7   7   6  0.723129     61/61      RandomExcursionsVariant
+  4   8   7   7   4   5   7   4   8   7  0.900104     61/61      RandomExcursionsVariant
+  4   5  10   5   5   3   9   4  12   4  0.116519     61/61      RandomExcursionsVariant
+  6   7   9   4   7   6   8   2   3   9  0.452799     61/61      RandomExcursionsVariant
+  8   9   3   8   7   4   7   5   5   5  0.756476     60/61      RandomExcursionsVariant
+  7   9   3   8   3   4   7   5  12   3  0.128379     61/61      RandomExcursionsVariant
+  6   2   8   6   5   9   4   6  11   4  0.311542     61/61      RandomExcursionsVariant
+  5   3   8   7  10   9   9   4   5   1  0.155209     61/61      RandomExcursionsVariant
+  5   6   8   5   9   5   8   5   1   9  0.422034     61/61      RandomExcursionsVariant
+  5   9   7   8   4  10   6   3   4   5  0.517442     60/61      RandomExcursionsVariant
+  9   6   5   5   6  10   8   6   3   3  0.517442     61/61      RandomExcursionsVariant
+  7   7   6   5   3   5  12   5   7   4  0.422034     61/61      RandomExcursionsVariant
+  4  11   6   4   6   6   6   8   3   7  0.551026     61/61      RandomExcursionsVariant
+  6   8   4   9   5   4   7   7   7   4  0.848588     60/61      RandomExcursionsVariant
+  7   9   3   4   5   8   8   7   7   3  0.619772     60/61      RandomExcursionsVariant
+  8   8   6   3   7   8   6   5   8   2  0.619772     61/61      RandomExcursionsVariant
+  6   9  12   8   9  10  11  12  12  11  0.935716     99/100     Serial
+  4  11  10  11   9  11  10   9   9  16  0.554420    100/100     Serial
+  3   7  10  15  10  11   9  12  10  13  0.366918    100/100     LinearComplexity
+
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+The minimum pass rate for each statistical test with the exception of the
+random excursion (variant) test is approximately = 96 for a
+sample size = 100 binary sequences.
+
+The minimum pass rate for the random excursion (variant) test
+is approximately = 58 for a sample size = 61 binary sequences.
+
+For further guidelines construct a probability table using the MAPLE program
+provided in the addendum section of the documentation.
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -

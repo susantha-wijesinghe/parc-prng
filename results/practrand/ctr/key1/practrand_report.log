@@ -1,0 +1,71 @@
+RNG_test using PractRand version 0.96
+RNG = RNG_stdin64, seed = unknown
+test set = core, folding = standard (64 bit)
+
+rng=RNG_stdin64, seed=unknown
+length= 4 megabytes (2^22 bytes), time= 2.5 seconds
+  no anomalies in 124 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 8 megabytes (2^23 bytes), time= 5.9 seconds
+  no anomalies in 135 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 16 megabytes (2^24 bytes), time= 12.3 seconds
+  no anomalies in 147 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 32 megabytes (2^25 bytes), time= 25.4 seconds
+  no anomalies in 159 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 64 megabytes (2^26 bytes), time= 52.2 seconds
+  Test Name                         Raw       Processed     Evaluation       
+  [Low1/64]BCFN(2+0,13-7U)          R=  -5.3  p =1-4.7e-4   unusual          
+  [Low1/64]DC6-9x1Bytes-1           R=  +6.2  p =  2.8e-3   unusual          
+  ...and 170 test result(s) without anomalies
+
+rng=RNG_stdin64, seed=unknown
+length= 128 megabytes (2^27 bytes), time= 105 seconds
+  no anomalies in 185 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 256 megabytes (2^28 bytes), time= 224 seconds
+  no anomalies in 199 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 512 megabytes (2^29 bytes), time= 447 seconds
+  no anomalies in 213 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 1 gigabyte (2^30 bytes), time= 863 seconds
+  Test Name                         Raw       Processed     Evaluation       
+  [Low4/64]DC6-9x1Bytes-1           R=  +6.1  p =  2.9e-3   unusual          
+  ...and 226 test result(s) without anomalies
+
+rng=RNG_stdin64, seed=unknown
+length= 2 gigabytes (2^31 bytes), time= 1708 seconds
+  Test Name                         Raw       Processed     Evaluation       
+  [Low4/64]DC6-9x1Bytes-1           R=  +6.7  p =  1.0e-3   unusual          
+  ...and 241 test result(s) without anomalies
+
+rng=RNG_stdin64, seed=unknown
+length= 4 gigabytes (2^32 bytes), time= 3400 seconds
+  no anomalies in 256 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 8 gigabytes (2^33 bytes), time= 6514 seconds
+  no anomalies in 270 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 16 gigabytes (2^34 bytes), time= 12577 seconds
+  no anomalies in 283 test result(s)
+
+rng=RNG_stdin64, seed=unknown
+length= 32 gigabytes (2^35 bytes), time= 24705 seconds
+  no anomalies in 296 test result(s)
+
+
+real	411m46.797s
+user	395m39.419s
+sys	0m38.885s
