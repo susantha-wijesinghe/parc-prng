@@ -48,7 +48,7 @@ The repository provides:
 | Table 4, collision counts | `results/collision/results.csv`, `results/collision/logs/`, `results/collision/positive_control.md` |
 | Table 5, confirmed collision pairs of PARC key1 | `results/collision/parc_key1_pairs.csv`, `results/collision/logs/confirm_pairs_parc_key1.log` |
 | Sec. 3.6, parallel generator against the serial model | `results/collision/logs/verify_parallel_vs_serial.txt` |
-| Tables 6 and 7, FPGA results | `results/vivado/` (the README there gives the Fmax method and the derived figures); cycle counts from `HDL/tb_parc_single_latency.v`, `HDL/tb_parc_dual_latency.v`, `HDL/tb_ctr_ofb_latency.v` |
+| Tables 6 and 7, FPGA results | `results/vivado/`; the README there gives Fmax = 1/(T − WNS) at T = 10 ns and the derived throughput and energy per bit; cycle counts from `HDL/tb_parc_single_latency.v`, `HDL/tb_parc_dual_latency.v`, `HDL/tb_ctr_ofb_latency.v` |
 
 Files not used for any number in the paper:
 
@@ -158,7 +158,7 @@ The arguments for all four designs are listed in `results/vivado/README.md`.
   - the positive-control result;
   - the serial-model confirmation of all 8 PARC key1 collision indices;
   - the 2^24-block parallel-vs-serial check;
-  - the Fmax method in `results/vivado/README.md`;
+  - Fmax defined as 1/(T − WNS) at T = 10 ns, with the resulting throughput, in `results/vivado/README.md` (the 1/(data path delay) figures of manuscript versions up to v7 are kept there as a labelled note);
   - notes on the STS-flagged rows, the collision gate and the crash/resume test;
   - `CITATION.cff` version 1.1 and `.zenodo.json`.
 
