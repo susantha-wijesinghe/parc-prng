@@ -40,13 +40,22 @@ The repository provides:
 
 | Paper item | Files |
 |---|---|
-| Table 1, known-answer vectors | `kat/table1_kat.txt` |
-| Table 2, evaluation campaigns | Logs in `results/` |
-| Table 3, ten-key NIST SP 800-22 campaign | `results/nist/` |
+| Table 1, known-answer vectors | `kat/table1_kat.txt` (rows 0-4 of `fixtures/cross_check_case_a.txt`) |
+| Sec. 3.4, 1000-block dual/single-core equivalence (2000 checks) | `HDL/tb_cross_check_fixture.v`, `fixtures/cross_check_case_a.txt` |
+| Table 2, evaluation campaigns | `results/campaign_times.md` (each row with its source file) |
+| Table 3, ten-key NIST SP 800-22 campaign | `results/nist/` (reports, console logs, driver `run_assess.exp` / `run_nist_campaign.sh`, `aggregate_nist.py`) |
 | PractRand and TestU01 results (Section 4.1) | `results/practrand/`, `results/testu01/` |
-| Table 4, collision counts | `results/collision/results.csv`, `results/collision/logs/` |
-| Table 5, confirmed collision pairs of PARC key1 | `results/collision/parc_key1_pairs.csv` |
-| Tables 6 and 7, FPGA results | `results/vivado/` |
+| Table 4, collision counts | `results/collision/results.csv`, `results/collision/logs/`, `results/collision/positive_control.md` |
+| Table 5, confirmed collision pairs of PARC key1 | `results/collision/parc_key1_pairs.csv`, `results/collision/logs/confirm_pairs_parc_key1.log` |
+| Sec. 3.6, parallel generator against the serial model | `results/collision/logs/verify_parallel_vs_serial.txt` |
+| Tables 6 and 7, FPGA results | `results/vivado/` (the README there gives the Fmax method and the derived figures); cycle counts from `HDL/tb_parc_single_latency.v`, `HDL/tb_parc_dual_latency.v`, `HDL/tb_ctr_ofb_latency.v` |
+
+Files not used for any number in the paper:
+
+- `HDL/tb_parc_rng_10Mbit.v` is a first-round artefact (a 10 Mbit RTL output dump used in the first submission). It was not used for any result of the revised paper, whose statistical data come from the C model (`c/nist_stream_gen.c`, `c/testu01_harness.c`). It is kept for reference.
+- `HDL/tb_ctr_ofb_cross_check.v`, `fixtures/cross_check_ctr.txt`, `fixtures/cross_check_ofb.txt` and `python/gen_ctr_ofb_vectors.py` check the CTR and OFB baselines bit-exactly against the Python model.
+- `python/test_reflection.py` checks the reflected branch against PRINCE decryption (205 cases).
+- `scripts/poisson_gate.py` and `results/collision/logs/collision_gate_result.txt` record the check on the PARC key0 count that had to pass before the PARC key1 run was started (see `results/collision/README.md`).
 
 ## Building and testing
 
@@ -138,6 +147,20 @@ The arguments for all four designs are listed in `results/vivado/README.md`.
 
 - The collision test generates 2^34 blocks per run, which is 128 GiB of output. The raw output is not included. The repository contains the counts, the run logs, the checkpoint records, and the four collision pairs found for PARC key1, which can be re-verified with `scripts/confirm_pairs.c`.
 - Local file paths and host names in the raw tool output have been replaced with neutral placeholders. Each folder in `results/` states the replacement used.
+- A few values could not be backed by a deposited raw file because the raw output was not kept. These are labelled where they appear as "transcribed from the lab log of <date>; raw output not retained". Values regenerated for v1.1 are labelled with the date of the re-run instead.
+
+## Versions
+
+- **v1.0** (2026-10-17, commit `ae0c2ec`): initial release.
+- **v1.1**: adds the material needed to check every number in the paper against this repository, with no change to any code or deposited result file:
+  - `results/campaign_times.md` (Table 2 row by row);
+  - the recreated NIST driver, with a byte-identical re-run of PARC key0;
+  - the positive-control result;
+  - the serial-model confirmation of all 8 PARC key1 collision indices;
+  - the 2^24-block parallel-vs-serial check;
+  - the Fmax method in `results/vivado/README.md`;
+  - notes on the STS-flagged rows, the collision gate and the crash/resume test;
+  - `CITATION.cff` version 1.1 and `.zenodo.json`.
 
 ## License
 
