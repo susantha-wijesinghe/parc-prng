@@ -1,0 +1,23 @@
+{
+  "title": "PARC: reference implementations, RTL and result files",
+  "version": "1.1",
+  "upload_type": "software",
+  "description": "Reference implementations (Python and C), Verilog-2005 RTL and testbenches, the Vivado constraints and power-analysis flow, the collision-test harness, and the result files (NIST SP 800-22, PractRand, TestU01, collision test, Vivado reports) for the paper \"PARC: A Cipher-Aware Reflective Architecture for Lightweight Pseudo-Random Number Generation on FPGA\" (submitted to the Journal of Cryptographic Engineering).",
+  "creators": [
+    {
+      "name": "Wijesinghe, W.A. Susantha",
+      "affiliation": "Department of Electronics, Wayamba University of Sri Lanka",
+      "orcid": "0000-0002-8485-5369"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "pseudo-random number generation",
+    "PRINCE",
+    "block cipher modes",
+    "FPGA",
+    "birthday bound",
+    "NIST SP 800-22"
+  ]
+}

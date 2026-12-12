@@ -2,8 +2,11 @@ cff-version: 1.2.0
 message: "If you use this software or data, please cite the paper below."
 title: "PARC: reference implementations, RTL and result files"
 type: software
+version: "1.1"
+date-released: "2026-12-12"   # set to the GitHub release date
 license: MIT
 repository-code: "https://github.com/susantha-wijesinghe/parc-prng"
+# doi:   (left empty on purpose: add the Zenodo DOI here after archiving; an empty value is not valid CFF)
 authors:
   - family-names: Wijesinghe
     given-names: W.A. Susantha
