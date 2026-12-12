@@ -1,0 +1,65 @@
+# verify_parallel_vs_serial.txt - parallel collision generator against the serial reference model
+#
+# Checks that scripts/collision_gen (multithreaded, used for the 2^34-block runs) writes the same
+# output stream as the serial reference c/nist_stream_gen (which links the same c/prince.c and
+# c/parc_generator.c), for the first 2^24 = 16,777,216 blocks of each mode, key0 of
+# results/nist/README.md. Both programs write big-endian 64-bit blocks (134,217,728 bytes).
+#
+# Regenerated on 2026-12-12 for release v1.1 from the files of tag v1.0 (commit ae0c2ec).
+# Host: Intel Core i5-8500 (6 cores), macOS, Apple clang 17.0.0. Started 2026-12-12T01:57:40Z, finished 2026-12-12T02:10:10Z.
+#
+# Build (repository root):
+#   cd c && gcc -O2 -Wall -o nist_stream_gen prince.c parc_generator.c nist_stream_gen.c && cd ..
+#   gcc -O2 -Wall -pthread -o scripts/collision_gen scripts/collision_gen.c c/prince.c
+#
+# Commands, for <mode> in parc, ctr, ofb:
+#   ./c/nist_stream_gen <mode> bcd7fb5e6967d9e8 77fb2c0a9f29f78f 583e4eeaaac45350 becccfc892529f2f 16777216 ref_<mode>.bin
+#   ./scripts/collision_gen verify <mode> bcd7fb5e6967d9e8 77fb2c0a9f29f78f 583e4eeaaac45350 becccfc892529f2f 16777216 par_<mode>.bin 6
+#   cmp ref_<mode>.bin par_<mode>.bin
+#   shasum -a 256 ref_<mode>.bin par_<mode>.bin
+# (collision_gen parallelizes PARC and CTR over the 6 threads; OFB is inherently serial.)
+#
+# Result: identical for all three modes (cmp reports no difference). The SHA-256 values equal
+# those recorded in the lab log of 2026-10-03, before the production runs.
+#
+# mode  SHA-256 (ref = par)                                                 ref wall-clock  par wall-clock
+  parc  229e5ff18acb2e321406f7cd127e717f5e7e0d7f0be94705e7299fb249640f64  183.90 s        234.67 s
+  ctr   67aaf69fd51b4379b23bc542708919fe6978e566058b8759c6fa59ffd85a9893   92.53 s         20.27 s
+  ofb   54e0fef61fb557972bc040dfa42899e6e1d3ea2e3b151e6a8b035af241323bab   93.27 s        118.91 s
+
+# Raw output of this run:
+2026-12-12T01:57:40Z
+[ref parc] real 183.90
+[ref parc] user 180.87
+[ref parc] sys 0.45
+[par parc] real 234.67
+[par parc] user 327.32
+[par parc] sys 19.43
+[parc] cmp: identical
+size 134217728 par_parc.bin
+size 134217728 ref_parc.bin
+229e5ff18acb2e321406f7cd127e717f5e7e0d7f0be94705e7299fb249640f64  ref_parc.bin
+229e5ff18acb2e321406f7cd127e717f5e7e0d7f0be94705e7299fb249640f64  par_parc.bin
+[ref ctr] real 92.53
+[ref ctr] user 90.34
+[ref ctr] sys 0.30
+[par ctr] real 20.27
+[par ctr] user 77.67
+[par ctr] sys 31.45
+[ctr] cmp: identical
+size 134217728 par_ctr.bin
+size 134217728 ref_ctr.bin
+67aaf69fd51b4379b23bc542708919fe6978e566058b8759c6fa59ffd85a9893  ref_ctr.bin
+67aaf69fd51b4379b23bc542708919fe6978e566058b8759c6fa59ffd85a9893  par_ctr.bin
+[ref ofb] real 93.27
+[ref ofb] user 91.88
+[ref ofb] sys 0.20
+[par ofb] real 118.91
+[par ofb] user 94.97
+[par ofb] sys 19.30
+[ofb] cmp: identical
+size 134217728 par_ofb.bin
+size 134217728 ref_ofb.bin
+54e0fef61fb557972bc040dfa42899e6e1d3ea2e3b151e6a8b035af241323bab  ref_ofb.bin
+54e0fef61fb557972bc040dfa42899e6e1d3ea2e3b151e6a8b035af241323bab  par_ofb.bin
+2026-12-12T02:10:10Z
