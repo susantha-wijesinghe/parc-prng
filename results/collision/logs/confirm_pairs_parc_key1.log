@@ -1,0 +1,51 @@
+# confirm_pairs_parc_key1.log - serial-model re-computation of the 8 indices of parc_key1_pairs.csv
+#
+# Regenerated on 2026-12-12 for release v1.1 from the files of tag v1.0 (commit ae0c2ec).
+# Host: Intel Core i5-8500 (6 cores), macOS, Apple clang 17.0.0.
+# Build (repository root):
+#   gcc -O2 -Wall -o scripts/confirm_pairs scripts/confirm_pairs.c c/prince.c c/parc_generator.c
+# Each pair was run separately with a one-row copy of results/collision/parc_key1_pairs.csv
+# (header + that pair's row) as the last argument:
+#   scripts/confirm_pairs 0063bb62d4ca91d7 59973a93bdfec7ce bd414344bf0cdf4a 49b0761aa1aa2a9b \
+#       results/collision/checkpoints/parc_key1/segment_checkpoints.csv pairN.csv
+# Running it once with the full parc_key1_pairs.csv checks all four pairs in one process (about 18 min).
+# Pair numbers below are the row order of parc_key1_pairs.csv (and of Table 5 of the paper).
+# Pair 3 ran alone (finished 2026-12-12T01:24:18Z, wall-clock 2m14.39s).
+# Pairs 1, 2 and 4 ran in parallel, started 2026-12-12T01:48:03Z, all finished by 2026-12-12T01:54:13Z.
+# confirm_pairs numbers pairs within its own input file, so every one-row run prints "pair 1".
+# Result: 8/8 indices recomputed equal to the stored value.
+
+===== pair 1 (row 1 of parc_key1_pairs.csv) =====
+loaded 512 segment checkpoints
+pair 1: i=351902215 j=16695485748 distance=16343583533 value=0b6893264ba99e60
+  index=351902215 start_checkpoint_blocks_done=335544320 steps_walked=16357896 recomputed=0b6893264ba99e60 expected=0b6893264ba99e60 PASS
+  index=16695485748 start_checkpoint_blocks_done=16676552704 steps_walked=18933045 recomputed=0b6893264ba99e60 expected=0b6893264ba99e60 PASS
+ALL PAIRS CONFIRMED
+wall-clock (s) 306.13
+
+===== pair 2 (row 2 of parc_key1_pairs.csv) =====
+loaded 512 segment checkpoints
+pair 1: i=3999528562 j=11542009015 distance=7542480453 value=278423af46e47ffc
+  index=3999528562 start_checkpoint_blocks_done=3992977408 steps_walked=6551155 recomputed=278423af46e47ffc expected=278423af46e47ffc PASS
+  index=11542009015 start_checkpoint_blocks_done=11509170176 steps_walked=32838840 recomputed=278423af46e47ffc expected=278423af46e47ffc PASS
+ALL PAIRS CONFIRMED
+wall-clock (s) 343.19
+
+===== pair 3 (row 3 of parc_key1_pairs.csv) =====
+loaded 512 segment checkpoints
+pair 1: i=7656517196 j=14168857465 distance=6512340269 value=628ef2b75f771f0b
+  index=7656517196 start_checkpoint_blocks_done=7650410496 steps_walked=6106701 recomputed=628ef2b75f771f0b expected=628ef2b75f771f0b PASS
+  index=14168857465 start_checkpoint_blocks_done=14159970304 steps_walked=8887162 recomputed=628ef2b75f771f0b expected=628ef2b75f771f0b PASS
+ALL PAIRS CONFIRMED
+wall-clock 2:14.39
+
+===== pair 4 (row 4 of parc_key1_pairs.csv) =====
+loaded 512 segment checkpoints
+pair 1: i=682709042 j=16875118656 distance=16192409614 value=9831df82f5a257d4
+  index=682709042 start_checkpoint_blocks_done=671088640 steps_walked=11620403 recomputed=9831df82f5a257d4 expected=9831df82f5a257d4 PASS
+  index=16875118656 start_checkpoint_blocks_done=16844324864 steps_walked=30793793 recomputed=9831df82f5a257d4 expected=9831df82f5a257d4 PASS
+ALL PAIRS CONFIRMED
+wall-clock (s) 369.72
+
+===== summary =====
+8/8 PASS
