@@ -9,6 +9,9 @@ For each run, N = 2^34 consecutive 64-bit output blocks were generated and every
 | parc_key0 | 6 | 8.0 |
 | ctr_key0 | 0 | 8.0 |
 | parc_key1 | 4 | 8.0 |
+| positive control (48-bit, N = 2^30) | 2045 | 2048.0 |
+
+The positive control is described in `positive_control.md`.
 
 ## Layout
 
@@ -25,6 +28,7 @@ results/collision/
   logs/collision_gate_result.txt Poisson check on parc_key0 before parc_key1 was started (scripts/poisson_gate.py)
   checkpoints/<label>/checkpoint.bin              final generator checkpoint of each run
   checkpoints/parc_key1/segment_checkpoints.csv   (blocks_done, feedback state) after every segment of parc_key1
+  positive_control.md         the 48-bit positive control at N = 2^30 (construction, count, expectation, timing)
   logs/confirm_pairs_parc_key1.log      serial-model re-computation of the 8 indices of parc_key1_pairs.csv
   logs/verify_parallel_vs_serial.txt    2^24-block byte-for-byte check of the parallel generator against the serial model
 ```
