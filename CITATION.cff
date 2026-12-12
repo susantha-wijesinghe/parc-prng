@@ -6,7 +6,7 @@ version: "1.1"
 date-released: "2026-12-12"   # set to the GitHub release date
 license: MIT
 repository-code: "https://github.com/susantha-wijesinghe/parc-prng"
-# doi:   (left empty on purpose: add the Zenodo DOI here after archiving; an empty value is not valid CFF)
+doi: 10.5281/zenodo.25112692
 authors:
   - family-names: Wijesinghe
     given-names: W.A. Susantha
