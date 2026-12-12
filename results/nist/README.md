@@ -9,7 +9,9 @@ results/nist/
   <mode>/key<N>/finalAnalysisReport.txt   assess summary report
   <mode>/key<N>/assess_console.log        console transcript of the assess run
   aggregate_nist.py                       parses all 30 reports
-  nist_aggregate.json                  output of aggregate_nist.py (passed/total per test per mode)
+  nist_aggregate.json                     output of aggregate_nist.py (passed/total per test per mode)
+  run_assess.exp, run_nist_campaign.sh    driver (recreated for v1.1, see below)
+  rerun_v1.1_parc_key0.txt                re-run of PARC key0 with that driver (byte-identical)
 ```
 
 `<mode>` is `parc`, `ctr` or `ofb`; `key<N>` is `key0` to `key9`, matching the key table below.
@@ -38,7 +40,18 @@ cd c && gcc -O2 -o nist_stream_gen prince.c parc_generator.c nist_stream_gen.c
 ./nist_stream_gen <parc|ctr|ofb> <k0> <k1> <C0> <F-1> 1562500 stream.bin
 ```
 
-1,562,500 blocks = 100 sequences × 1,000,000 bits / 64 bits per block. Each `stream.bin` was then given to `assess 1000000` (input file, binary mode, 100 bitstreams).
+1,562,500 blocks = 100 sequences × 1,000,000 bits / 64 bits per block. Each `stream.bin` was then given to `assess 1000000` with these answers to its prompts: generator 0 (input file), the stream file, 1 (apply all 15 tests), 0 (keep the default parameters listed above), 100 bitstreams, input mode 1 (binary).
+
+### Driver (recreated for v1.1)
+
+The original driver was not kept. `run_assess.exp` (an `expect` script) and `run_nist_campaign.sh` recreate it from the recorded prompt sequence:
+
+```
+sh results/nist/run_nist_campaign.sh <sts_dir> <stream_dir> <out_dir>            # all 30 combinations
+sh results/nist/run_nist_campaign.sh <sts_dir> <stream_dir> <out_dir> parc:0     # one combination
+```
+
+`<sts_dir>` is an STS 2.1.2 build directory. The driver writes `<out_dir>/<mode>/key<N>/finalAnalysisReport.txt` and `assess_console.log`, with the stream directory replaced by `<stream_dir>`. `rerun_v1.1_parc_key0.txt` records a re-run of PARC key0 with this driver. Both its report and its console log are byte-identical to the deposited files. That run took 8 min 13 s, which gives about 4.1 h for all 30.
 
 To recompute the aggregate:
 

@@ -1,0 +1,52 @@
+#!/usr/bin/expect -f
+# run_assess.exp - drive NIST STS 2.1.2 `assess` non-interactively
+# Author: W.A. Susantha Wijesinghe
+# Email: susantha@wyb.ac.lk
+# Date: 12/12/2026
+# SPDX-License-Identifier: MIT
+#
+# Recreated for release v1.1. The original driver was not kept. This script
+# answers the prompts in the order recorded in every deposited
+# results/nist/<mode>/key<N>/assess_console.log:
+#
+#   generator        0    (Input File)
+#   input file       <stream_file>
+#   apply all tests  1    (all 15 tests)
+#   parameters       0    (accept STS defaults: BlockFrequency M=128,
+#                          NonOverlappingTemplate m=9, OverlappingTemplate m=9,
+#                          ApproximateEntropy m=10, Serial m=16,
+#                          LinearComplexity M=500)
+#   bitstreams       100
+#   input mode       1    (Binary)
+#
+# with sequence length 1,000,000 bits (`assess 1000000`). The significance
+# level is the STS default, alpha = 0.01 (set in STS's defs.h, not a prompt).
+#
+# Usage:
+#   expect run_assess.exp <sts_dir> <stream_file> > assess_console.log
+#
+# <sts_dir> is an STS 2.1.2 build directory (it contains `assess`,
+# `templates/` and `experiments/AlgorithmTesting/`). assess writes its report
+# to <sts_dir>/experiments/AlgorithmTesting/finalAnalysisReport.txt.
+# The console output (assess_console.log) carries the pty's CR-LF line ends,
+# as in the deposited logs.
+
+if {[llength $argv] != 2} {
+    puts stderr "usage: run_assess.exp <sts_dir> <stream_file>"
+    exit 2
+}
+set sts_dir [lindex $argv 0]
+set stream  [lindex $argv 1]
+set timeout -1
+
+cd $sts_dir
+spawn ./assess 1000000
+expect "Enter Choice:"                  ; send "0\r"
+expect "User Prescribed Input File:"    ; send "$stream\r"
+expect "Enter Choice:"                  ; send "1\r"
+expect "Select Test (0 to continue):"   ; send "0\r"
+expect "How many bitstreams?"           ; send "100\r"
+expect "Select input mode:"             ; send "1\r"
+expect "Statistical Testing Complete"
+expect eof
+puts "EOF_REACHED"

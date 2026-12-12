@@ -1,0 +1,28 @@
+# rerun_v1.1_parc_key0.txt - check that the recreated NIST driver reproduces a deposited report
+#
+# Date: 2026-12-12 (release v1.1). Host: Intel Core i5-8500 (6 cores), macOS.
+# NIST STS 2.1.2 `assess`, the same build as the original campaign, run from a copy holding
+# only `assess`, `templates/` and an empty `experiments/` tree.
+# Repository files: tag v1.0 (commit ae0c2ec) plus results/nist/run_assess.exp and
+# results/nist/run_nist_campaign.sh of v1.1.
+#
+# Commands (repository root):
+#   cd c && gcc -O2 -Wall -o nist_stream_gen prince.c parc_generator.c nist_stream_gen.c && cd ..
+#   sh results/nist/run_nist_campaign.sh <sts_dir> <stream_dir> <out_dir> parc:0
+#   diff <out_dir>/parc/key0/finalAnalysisReport.txt results/nist/parc/key0/finalAnalysisReport.txt
+#   diff <out_dir>/parc/key0/assess_console.log      results/nist/parc/key0/assess_console.log
+#
+# Driver output:
+[2026-12-12T01:49:12Z] parc key0: generating stream
+[2026-12-12T01:49:26Z] parc key0: assess
+[2026-12-12T01:57:25Z] parc key0: done
+# wall-clock 8m13.16s (481.81 s user, 2.82 s system): stream 14 s, assess 7m59s
+#
+# Result: both diffs empty (the files are byte-identical).
+#
+# SHA-256
+ed4daecab68d79c3af052591b3fee7b3544cf4cbdd456054ed09b67be368a2e6  stream <stream_dir>/parc_key0.bin (12,500,000 bytes = 1,562,500 blocks)
+fbd048bf481b4f9746f69d2b4e6b8a3a11c88a307e68dd9de4de63cc84c4c803  re-run finalAnalysisReport.txt
+fbd048bf481b4f9746f69d2b4e6b8a3a11c88a307e68dd9de4de63cc84c4c803  deposited results/nist/parc/key0/finalAnalysisReport.txt
+4723f4717a2553dc21a8955cb41125073e0806eab00b3ccc4031af8b7023d5f2  re-run assess_console.log
+4723f4717a2553dc21a8955cb41125073e0806eab00b3ccc4031af8b7023d5f2  deposited results/nist/parc/key0/assess_console.log
