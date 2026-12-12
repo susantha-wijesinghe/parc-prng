@@ -18,7 +18,16 @@ results/nist/
 
 ## Keys and seeds (64-bit hex)
 
-Generated with Python's `random.seed(20260914)`. The same ten rows are used for all three modes: `parc` uses `C0` and `F-1`, `ctr` uses `C0`, and `ofb` uses `F-1` as its register seed.
+Generated with Python's `random.seed(20260914)`, drawing four 64-bit values per row in the order k0, k1, C0, F-1:
+
+```python
+import random
+random.seed(20260914)
+for i in range(10):
+    k0, k1, c0, f0 = (random.getrandbits(64) for _ in range(4))
+    print(f"key{i} {k0:016x} {k1:016x} {c0:016x} {f0:016x}")
+```
+ The same ten rows are used for all three modes: `parc` uses `C0` and `F-1`, `ctr` uses `C0`, and `ofb` uses `F-1` as its register seed.
 
 | key | k0 | k1 | C0 | F-1 |
 |---|---|---|---|---|
@@ -40,7 +49,9 @@ cd c && gcc -O2 -o nist_stream_gen prince.c parc_generator.c nist_stream_gen.c
 ./nist_stream_gen <parc|ctr|ofb> <k0> <k1> <C0> <F-1> 1562500 stream.bin
 ```
 
-1,562,500 blocks = 100 sequences × 1,000,000 bits / 64 bits per block. Each `stream.bin` was then given to `assess 1000000` with these answers to its prompts: generator 0 (input file), the stream file, 1 (apply all 15 tests), 0 (keep the default parameters listed above), 100 bitstreams, input mode 1 (binary).
+1,562,500 blocks = 100 sequences × 1,000,000 bits / 64 bits per block. Each `stream.bin` was then given to `assess 1000000` with these answers to its prompts: generator 0 (input file), the stream file, 1 (apply all 15 tests), 0 (keep the default parameters listed above), 100 bitstreams, input mode 1 (binary). The significance level is the STS default, α = 0.01 (`ALPHA` in STS's `include/defs.h`). The prompt sequence is visible in every `assess_console.log`.
+
+The 30 combinations were run one after another, from 2026-09-14 13:26 to 17:26 local time, about 4.0 h (Table 2 of the paper). These times are transcribed from the lab log of 2026-09-14; raw output not retained.
 
 ### Driver (recreated for v1.1)
 
@@ -52,6 +63,17 @@ sh results/nist/run_nist_campaign.sh <sts_dir> <stream_dir> <out_dir> parc:0    
 ```
 
 `<sts_dir>` is an STS 2.1.2 build directory. The driver writes `<out_dir>/<mode>/key<N>/finalAnalysisReport.txt` and `assess_console.log`, with the stream directory replaced by `<stream_dir>`. `rerun_v1.1_parc_key0.txt` records a re-run of PARC key0 with this driver. Both its report and its console log are byte-identical to the deposited files. That run took 8 min 13 s, which gives about 4.1 h for all 30.
+
+## Rows flagged by STS
+
+STS marks a proportion with `*` when the pass count falls outside (1−α) ± 3·sqrt(α(1−α)/n), times n and truncated to an integer, where n is the number of sequences for that row. For n = 100 this flags 95/100 or less. For the random excursion tests, n is the number of qualifying sequences (53 to 72 here). The 30 reports contain 20 flagged rows:
+
+- NonOverlappingTemplate: 14 (PARC 1, CTR 5, OFB 8; thirteen at 95/100, one at 94/100);
+- PARC key8, RandomExcursionsVariant, x = +6, +7, +8: 53/57 each (threshold 54);
+- CTR key1, Rank: 95/100 (threshold 96);
+- CTR key4, RandomExcursions, x = +1: 52/56; RandomExcursionsVariant, x = +1: 52/56 (threshold 53).
+
+Computed row by row from each row's n with a pass probability of 0.99, an ideal generator gives 18.5 flagged rows in expectation over the 5640 rows. A count of 20 or more has probability 0.39. No uniformity P-value is below 0.0001, so no row carries the uniformity flag.
 
 To recompute the aggregate:
 
